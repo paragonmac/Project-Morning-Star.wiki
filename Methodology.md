@@ -725,7 +725,7 @@ openspace.sessionRecording.startPlayback("alpha_regio_flyover")
 
 ---
 
-### Troubleshooting
+### Troubleshooting / Areas of concern
 
 **Layer not appearing:**
 1. Check file paths in `.asset` file
@@ -747,9 +747,9 @@ openspace.sessionRecording.startPlayback("alpha_regio_flyover")
 
 ## Complete P0 Example
 
-**Goal:** GTDR → OpenSpace in under 6 hours
+**Goal:** GTDR → OpenSpace
 
-### Step 1: Data Acquisition (30 min)
+### Step 1: Data Acquisition
 ```bash
 # Create project directory
 mkdir MorningStar
@@ -759,7 +759,7 @@ cd MorningStar
 curl -L -O https://planetarymaps.usgs.gov/mosaic/Venus_Magellan_Topography_Global_4641m_v02.tif
 ```
 
-### Step 2: Extract Region (15 min)
+### Step 2: Extract Region
 ```bash
 # Extract Alpha Regio
 gdal_translate -projwin 0 0 30 -25 \
@@ -770,7 +770,7 @@ gdal_translate -projwin 0 0 30 -25 \
 gdalinfo alpha_regio_gtdr.tif
 ```
 
-### Step 3: Generate Tiles (2 hours)
+### Step 3: Generate Tiles
 ```bash
 # Using OSGeo4W shell
 python -m osgeo_utils.gdal2tiles -p raster -z 0-10 \
@@ -778,7 +778,7 @@ python -m osgeo_utils.gdal2tiles -p raster -z 0-10 \
   alpha_tiles/
 ```
 
-### Step 4: Create OpenSpace Asset (30 min)
+### Step 4: Create OpenSpace Asset 
 
 **File: `openspace/sync/morning_star/alpha_regio.asset`**
 ```lua
@@ -821,14 +821,14 @@ end)
 asset.export("AlphaRegioGTDR", AlphaRegioGTDR)
 ```
 
-### Step 5: Configure OpenSpace (30 min)
+### Step 5: Configure OpenSpace 
 
 **Add to your scene file or profile:**
 ```lua
 asset.require('morning_star/alpha_regio')
 ```
 
-### Step 6: Test & Document (1.5 hours)
+### Step 6: Test & Document 
 
 1. Launch OpenSpace
 2. Navigate to Venus
@@ -837,30 +837,7 @@ asset.require('morning_star/alpha_regio')
 5. Record flyover
 6. Document results
 
-**Total Time: ~6 hours** 
 
----
-
-## Expected Deliverables
-
-### P0 Deliverables:
-- [ ] Alpha Regio GTDR extracted (GeoTIFF)
-- [ ] Tile pyramid generated
-- [ ] OpenSpace layer configured
-- [ ] Screenshot of 3D visualization
-- [ ] 60-90 second flyover video
-
-### P1 Deliverables (Additional):
-- [ ] FMAP stereo pair processed
-- [ ] Pseudo-DEM generated
-- [ ] Comparison to GTDR
-- [ ] Documentation of workflow
-
-### P2 Deliverables (Additional):
-- [ ] ASP full pipeline run
-- [ ] DEM composite from multiple pairs
-- [ ] Accuracy assessment report
-- [ ] Complete runbook
 
 ---
 
@@ -891,7 +868,6 @@ asset.require('morning_star/alpha_regio')
 ## Contributors
 
 - Michael Macaluso - Project Lead
-- [Your collaborators]
 
 ---
 
