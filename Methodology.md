@@ -194,8 +194,7 @@ Tile and visualize
    ```bash
    gdal2tiles.py -z 0-7 alpha_regio_gtdr.tif alpha_regio_tiles/
    ```
-
-4. **Create OpenSpace Layer** (see [[OpenSpace Integration](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#openspace-integration)](#openspace-integration))
+4. **Create OpenSpace Layer** (see [OpenSpace Integration](#openspace-integration))
 
 **Time Estimate:** 2-4 hours
 
