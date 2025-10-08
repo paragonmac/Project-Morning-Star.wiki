@@ -5,55 +5,7 @@
 <h1>Acronyms &amp; Terminology Reference</h1>
 <p>Quick reference guide for abbreviations and acronyms used in Project Morning Star and Venus Magellan data processing.</p>
 <hr>
-<h2>Table of Contents</h2>
-<ul>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#mission--spacecraft">Mission &amp; Spacecraft</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#data-products">Data Products</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#processing--analysis">Processing &amp; Analysis</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#software--tools">Software &amp; Tools</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#organizations">Organizations</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#file-formats--standards">File Formats &amp; Standards</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#coordinate-systems--measurements">Coordinate Systems &amp; Measurements</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#general-remote-sensing">General Remote Sensing</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#project-specific-terms">Project-Specific Terms</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#venus-specific-terms">Venus-Specific Terms</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-data-product-resolution">Quick Reference: Data Product Resolution</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-look-angles">Quick Reference: Look Angles</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#confused-terms">Confused Terms</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#additional-resources">Additional Resources</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#contributing">Contributing</a></p>
-</li>
-</ul>
-<hr>
+
 <h2>Mission &amp; Spacecraft</h2>
 
 Acronym | Full Name | Description
