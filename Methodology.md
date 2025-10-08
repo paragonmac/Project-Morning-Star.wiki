@@ -36,7 +36,7 @@ This page documents methods for generating 3D terrain visualizations from NASA M
 
 ## Input Data Types
 
-### 1. **GTDR (Global Topographic Data Record)** ✅ Recommended for P0
+### 1. **GTDR (Global Topographic Data Record)** Recommended for P0
 - **Resolution:** 4641 m/pixel
 - **Coverage:** Global
 - **Data Type:** Elevation (meters above datum)
@@ -837,7 +837,7 @@ asset.require('morning_star/alpha_regio')
 5. Record flyover
 6. Document results
 
-**Total Time: ~6 hours** ✅
+**Total Time: ~6 hours** 
 
 ---
 
