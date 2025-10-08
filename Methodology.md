@@ -844,24 +844,24 @@ asset.require('morning_star/alpha_regio')
 ## References
 
 ### Papers
-- [[Bhushan et al. 2021 - Automated DEM generation from SkySat](https://www.sciencedirect.com/science/article/pii/S0924271620303506)](https://www.sciencedirect.com/science/article/pii/S0924271620303506)
-- [[Herrick et al. - Fine-Scale Venusian Topography](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2012EO120002)](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2012EO120002)
-- [[d'Angelo & Kuschk 2012 - Dense Multi-view Stereo](https://elib.dlr.de/77726/)](https://elib.dlr.de/77726/)
+- [[Bhushan et al. 2021 - Automated DEM generation from SkySat](https://www.sciencedirect.com/science/article/pii/S0924271620303506)]
+- [[Herrick et al. - Fine-Scale Venusian Topography](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2012EO120002)]
+- [[d'Angelo & Kuschk 2012 - Dense Multi-view Stereo](https://elib.dlr.de/77726/)]
 
 ### Documentation
-- [[NASA Ames Stereo Pipeline Docs](https://stereopipeline.readthedocs.io/)](https://stereopipeline.readthedocs.io/)
-- [[OpenSpace Documentation](https://openspaceproject.com/docs)](https://openspaceproject.com/docs)
+- [[NASA Ames Stereo Pipeline Docs](https://stereopipeline.readthedocs.io/)]
+- [[OpenSpace Documentation](https://openspaceproject.com/docs)]
 - [[GDAL Documentation](https://gdal.org/)](https://gdal.org/)
-- [[Magellan Mission Overview](https://pds-imaging.jpl.nasa.gov/portal/magellan_mission.html)](https://pds-imaging.jpl.nasa.gov/portal/magellan_mission.html)
+- [[Magellan Mission Overview](https://pds-imaging.jpl.nasa.gov/portal/magellan_mission.html)]
 
 ### Data Sources
-- [[PDS Geosciences Node - Magellan](https://pds-geosciences.wustl.edu/missions/magellan/)](https://pds-geosciences.wustl.edu/missions/magellan/)
-- [[USGS Astrogeology - Venus Maps](https://astrogeology.usgs.gov/search?pmi-target=venus)](https://astrogeology.usgs.gov/search?pmi-target=venus)
-- [[PDS Imaging Node - Magellan Data](https://pds-imaging.jpl.nasa.gov/volumes/magellan.html)](https://pds-imaging.jpl.nasa.gov/volumes/magellan.html)
+- [[PDS Geosciences Node - Magellan](https://pds-geosciences.wustl.edu/missions/magellan/)]
+- [[USGS Astrogeology - Venus Maps](https://astrogeology.usgs.gov/search?pmi-target=venus)]
+- [[PDS Imaging Node - Magellan Data](https://pds-imaging.jpl.nasa.gov/volumes/magellan.html)]
 
 ### Project Resources
-- [[Project Morning Star GitHub](https://github.com/your-repo)](https://github.com/your-repo)
-- [[AMNH Hack the Solar System Wiki](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)
+- [[Project Morning Star GitHub](https://github.com/your-repo)]
+- [[AMNH Hack the Solar System Wiki](https://github.com/amnh/HackTheSolarSystem/wiki/The-Hidden-Face-of-Venus)]
 
 ---
 
