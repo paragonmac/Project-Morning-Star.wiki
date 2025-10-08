@@ -846,7 +846,7 @@ asset.require('morning_star/alpha_regio')
 ### Papers
 - [[Bhushan et al. 2021 - Automated DEM generation from SkySat](https://www.sciencedirect.com/science/article/pii/S0924271620303506)]
 - [[Herrick et al. - Fine-Scale Venusian Topography](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2012EO120002)]
-- [[d'Angelo & Kuschk 2012 - Dense Multi-view Stereo]
+- [d'Angelo & Kuschk 2012 - Dense Multi-view Stereo](https://ieeexplore.ieee.org/document/6352565/)
 
 ### Documentation
 - [[NASA Ames Stereo Pipeline Docs](https://stereopipeline.readthedocs.io/)]
