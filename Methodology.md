@@ -851,7 +851,7 @@ asset.require('morning_star/alpha_regio')
 ### Documentation
 - [[NASA Ames Stereo Pipeline Docs](https://stereopipeline.readthedocs.io/)]
 - [[OpenSpace Documentation](https://openspaceproject.com/docs)]
-- [[GDAL Documentation](https://gdal.org/)](https://gdal.org/)
+- [[GDAL Documentation](https://gdal.org/)]
 - [[Magellan Mission Overview](https://pds-imaging.jpl.nasa.gov/portal/magellan_mission.html)]
 
 ### Data Sources
