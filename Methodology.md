@@ -7,14 +7,13 @@ This page documents methods for generating 3D terrain visualizations from NASA M
 ---
 
 ## Table of Contents
-- [[Understanding Height Data vs Imagery](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#understanding-height-data-vs-imagery)](#understanding-height-data-vs-imagery)
-- [[Input Data Types](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#input-data-types)](#input-data-types)
-- [[3D Generation Methods](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#3d-generation-methods)](#3d-generation-methods)
-- [[Processing Workflows](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#processing-workflows)](#processing-workflows)
-- [[Tools & Software](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#tools--software)](#tools--software)
-- [[OpenSpace Integration](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#openspace-integration)](#openspace-integration)
-- [[References](https://claude.ai/chat/f731ade0-6bf2-451e-bf32-4ca3ad218522#references)](#references)
-
+- [Understanding Height Data vs Imagery](#understanding-height-data-vs-imagery)
+- [Input Data Types](#input-data-types)
+- [3D Generation Methods](#3d-generation-methods)
+- [Processing Workflows](#processing-workflows)
+- [Tools & Software](#tools--software)
+- [OpenSpace Integration](#openspace-integration)
+- [References](#references)
 ---
 
 ## Understanding Height Data vs Imagery
