@@ -26,34 +26,7 @@ HDR     | High Dynamic Range          | Exposure technique for improved contrast
 GSD     | Ground Sample Distance      | Spatial resolution (meters per pixel)
 
 </pre>
-<hr class="border-border-300 my-2">
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Confused Terms</h2>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">DEM vs DSM vs DTM</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>DEM:</strong> Generic term for elevation model (can be either DSM or DTM)</li>
-<li class="whitespace-normal break-words"><strong>DSM:</strong> Includes vegetation/structures (what Magellan provides)</li>
-<li class="whitespace-normal break-words"><strong>DTM:</strong> Bare earth only (requires vegetation removal)</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">FMAP vs F-MIDR</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>FMAP:</strong> USGS-produced global mosaics from F-BIDRs</li>
-<li class="whitespace-normal break-words"><strong>F-MIDR:</strong> Individual full-resolution mosaicked quadrangles</li>
-<li class="whitespace-normal break-words">Often used interchangeably</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">GTDR vs GXDR</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>GXDR:</strong> Family of global products (generic term)</li>
-<li class="whitespace-normal break-words"><strong>GTDR:</strong> Specific topography product within GXDR family</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">SAR vs Radar</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>Radar:</strong> General term for radio detection and ranging</li>
-<li class="whitespace-normal break-words"><strong>SAR:</strong> Specific technique using synthetic aperture for higher resolution</li>
-</ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">GeoTIFF vs TIFF</h3>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><strong>TIFF:</strong> Image file format</li>
-<li class="whitespace-normal break-words"><strong>GeoTIFF:</strong> TIFF with embedded georeferencing metadata</li></ul><!--EndFragment-->
+
 </body>
 </html>Acronyms & Terminology Reference
 Quick reference guide for abbreviations and acronyms used in Project Morning Star and Venus Magellan data processing.
