@@ -18,26 +18,7 @@ GSD | Ground Sample Distance | Spatial resolution (meters per pixel).
 
 
 <hr>
-<h2>Confused Terms</h2>
-<h3>DEM vs DSM vs DTM</h3>
-<ul>
-<li>
-<p><strong>DEM:</strong> Generic term for an elevation grid (can be DSM or DTM).</p>
-</li>
-<li>
-<p><strong>DSM:</strong> Includes surface features (e.g., structures); for Venus, effectively “surface heights.”</p>
-</li>
-<li>
-<p><strong>DTM:</strong> Bare-earth only (Earth context—vegetation removed).</p>
-</li>
-</ul>
-<h3>FMAP vs F-MIDR</h3>
-<ul>
-<li>
-<p><strong>FMAP:</strong> USGS-produced global mosaics from F-BIDRs.</p>
-</li>
-<li>
-<p><strong>F-MIDR:</strong> Individual full-resolution mosaicked quadrangles.</p>
+
 </li>
 <li>
 <p><em>Often used interchangeably in casual references.</em></p>
