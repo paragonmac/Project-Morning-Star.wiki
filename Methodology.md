@@ -196,7 +196,6 @@ Tile and visualize
    ```
 4. **Create OpenSpace Layer** (see [OpenSpace Integration](#openspace-integration))
 
-**Time Estimate:** 2-4 hours
 
 ---
 
@@ -278,8 +277,6 @@ Tile and visualize
    ```
 
 8. **Generate Tiles** (same as P0)
-
-**Time Estimate:** 1-2 days
 
 ---
 
