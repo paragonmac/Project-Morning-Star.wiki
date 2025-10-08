@@ -17,13 +17,13 @@
 <hr class="border-border-300 my-2">
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Mission &amp; Spacecraft</h2>
 <pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Acronym | Full Name | Description
--- | -- | --
-MGN | Magellan | NASA spacecraft that mapped Venus 1990-1994
-SAR | Synthetic Aperture Radar | Radar imaging technique used by Magellan
-TDI | Time Delay Integration | Image processing technique for improved signal-to-noise
-HDR | High Dynamic Range | Exposure technique for improved contrast
-GSD | Ground Sample Distance | Spatial resolution (meters per pixel)
+Acronym |      Full Name              | Description
+------- | --------------------------- | 
+MGN     | Magellan                    | NASA spacecraft that mapped Venus 1990-1994
+SAR     | Synthetic Aperture Radar    | Radar imaging technique used by Magellan
+TDI     | Time Delay Integration      | Image processing technique for improved signal-to-noise
+HDR     | High Dynamic Range          | Exposure technique for improved contrast
+GSD     | Ground Sample Distance      | Spatial resolution (meters per pixel)
 
 </pre>
 <hr class="border-border-300 my-2">
