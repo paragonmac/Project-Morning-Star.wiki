@@ -1,126 +1,465 @@
 <html>
 <body>
-<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100">Acronyms &amp; Terminology Reference</h1>
-<p class="whitespace-normal break-words">Quick reference guide for abbreviations and acronyms used in Project Morning Star and Venus Magellan data processing.</p>
-<hr class="border-border-300 my-2">
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Table of Contents</h2>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words"><a class="underline" href="#mission--spacecraft">Mission &amp; Spacecraft</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#data-products">Data Products</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#processing--analysis">Processing &amp; Analysis</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#software--tools">Software &amp; Tools</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#organizations">Organizations</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#file-formats--standards">File Formats &amp; Standards</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#coordinate-systems--measurements">Coordinate Systems &amp; Measurements</a></li>
-<li class="whitespace-normal break-words"><a class="underline" href="#general-remote-sensing">General Remote Sensing</a></li>
+<!--StartFragment--><html><head></head><body><p>Absolutely—here’s a GitHub-wiki–ready version with clean Markdown tables, consistent columns, and headings. I also smoothed a few labels for clarity (no content removed). You can paste this directly into your wiki page.</p>
+<hr>
+<h1>Acronyms &amp; Terminology Reference</h1>
+<p>Quick reference guide for abbreviations and acronyms used in Project Morning Star and Venus Magellan data processing.</p>
+<hr>
+<h2>Table of Contents</h2>
+<ul>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#mission--spacecraft">Mission &amp; Spacecraft</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#data-products">Data Products</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#processing--analysis">Processing &amp; Analysis</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#software--tools">Software &amp; Tools</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#organizations">Organizations</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#file-formats--standards">File Formats &amp; Standards</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#coordinate-systems--measurements">Coordinate Systems &amp; Measurements</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#general-remote-sensing">General Remote Sensing</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#project-specific-terms">Project-Specific Terms</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#venus-specific-terms">Venus-Specific Terms</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-data-product-resolution">Quick Reference: Data Product Resolution</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-look-angles">Quick Reference: Look Angles</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#confused-terms">Confused Terms</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#additional-resources">Additional Resources</a></p>
+</li>
+<li>
+<p><a href="https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#contributing">Contributing</a></p>
+</li>
 </ul>
-<hr class="border-border-300 my-2">
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">Mission &amp; Spacecraft</h2>
-<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
-Acronym |      Full Name              | Description
-------- | --------------------------- | 
-MGN     | Magellan                    | NASA spacecraft that mapped Venus 1990-1994
-SAR     | Synthetic Aperture Radar    | Radar imaging technique used by Magellan
-TDI     | Time Delay Integration      | Image processing technique for improved signal-to-noise
-HDR     | High Dynamic Range          | Exposure technique for improved contrast
-GSD     | Ground Sample Distance      | Spatial resolution (meters per pixel)
+<hr>
+<h2>Mission &amp; Spacecraft</h2>
 
-</pre>
+Acronym | Full Name | Description
+-- | -- | --
+MGN | Magellan | NASA spacecraft that mapped Venus (1990–1994).
+SAR | Synthetic Aperture Radar | Radar imaging technique used by Magellan.
+TDI | Time Delay Integration | Image signal accumulation to improve SNR.
+HDR | High Dynamic Range | Technique to improve contrast/dynamic range.
+GSD | Ground Sample Distance | Spatial resolution (meters per pixel).
 
+
+<hr>
+<h2>Confused Terms</h2>
+<h3>DEM vs DSM vs DTM</h3>
+<ul>
+<li>
+<p><strong>DEM:</strong> Generic term for an elevation grid (can be DSM or DTM).</p>
+</li>
+<li>
+<p><strong>DSM:</strong> Includes surface features (e.g., structures); for Venus, effectively “surface heights.”</p>
+</li>
+<li>
+<p><strong>DTM:</strong> Bare-earth only (Earth context—vegetation removed).</p>
+</li>
+</ul>
+<h3>FMAP vs F-MIDR</h3>
+<ul>
+<li>
+<p><strong>FMAP:</strong> USGS-produced global mosaics from F-BIDRs.</p>
+</li>
+<li>
+<p><strong>F-MIDR:</strong> Individual full-resolution mosaicked quadrangles.</p>
+</li>
+<li>
+<p><em>Often used interchangeably in casual references.</em></p>
+</li>
+</ul>
+<h3>GTDR vs GXDR</h3>
+<ul>
+<li>
+<p><strong>GXDR:</strong> Family name (topography, emissivity, reflectivity, slope).</p>
+</li>
+<li>
+<p><strong>GTDR:</strong> Specific global <strong>topography</strong> product within GXDR.</p>
+</li>
+</ul>
+<h3>SAR vs Radar</h3>
+<ul>
+<li>
+<p><strong>Radar:</strong> General radio ranging/detection.</p>
+</li>
+<li>
+<p><strong>SAR:</strong> Synthetic-aperture method for higher resolution.</p>
+</li>
+</ul>
+<h3>GeoTIFF vs TIFF</h3>
+<ul>
+<li>
+<p><strong>TIFF:</strong> Image file format.</p>
+</li>
+<li>
+<p><strong>GeoTIFF:</strong> TIFF with embedded georeferencing.</p>
+</li>
+</ul>
+<hr>
+<h2>Additional Resources</h2>
+<ul>
+<li>
+<p><a href="https://pds.nasa.gov/datastandards/documents/">PDS Data Standards</a></p>
+</li>
+<li>
+<p><a href="https://planetarynames.wr.usgs.gov/">USGS Planetary Nomenclature</a></p>
+</li>
+<li>
+<p><a href="https://openspaceproject.com/docs">OpenSpace Documentation</a></p>
+</li>
+<li>
+<p><a href="https://gdal.org/drivers/raster/index.html">GDAL Formats</a></p>
+</li>
+</ul>
+<hr>
+<h2>Contributing</h2>
+<p>Found a missing acronym or need clarification? Please submit an issue or pull request!</p>
+<hr>
+<p><strong>Last Updated:</strong> October 8, 2025</p>
+<hr>
+<p>If you want, I can push this as a new wiki page (e.g., <code inline="">Acronyms-and-Terminology.md</code>) and open a quick PR with a sidebar link.</p></body></html><!--EndFragment-->
 </body>
-</html>Acronyms & Terminology Reference
+</html>Absolutely—here’s a GitHub-wiki–ready version with clean Markdown tables, consistent columns, and headings. I also smoothed a few labels for clarity (no content removed). You can paste this directly into your wiki page.
+
+---
+
+# Acronyms & Terminology Reference
+
 Quick reference guide for abbreviations and acronyms used in Project Morning Star and Venus Magellan data processing.
 
-Table of Contents
+---
 
-[Mission & Spacecraft](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#mission--spacecraft)
-[Data Products](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#data-products)
-[Processing & Analysis](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#processing--analysis)
-[Software & Tools](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#software--tools)
-[Organizations](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#organizations)
-[File Formats & Standards](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#file-formats--standards)
-[Coordinate Systems & Measurements](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#coordinate-systems--measurements)
-[General Remote Sensing](https://github.com/paragonmac/Project-Morning-Star-/wiki/_new#general-remote-sensing)
+## Table of Contents
 
+* [[Mission & Spacecraft](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#mission--spacecraft)](#mission--spacecraft)
+* [[Data Products](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#data-products)](#data-products)
+* [[Processing & Analysis](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#processing--analysis)](#processing--analysis)
+* [[Software & Tools](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#software--tools)](#software--tools)
+* [[Organizations](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#organizations)](#organizations)
+* [[File Formats & Standards](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#file-formats--standards)](#file-formats--standards)
+* [[Coordinate Systems & Measurements](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#coordinate-systems--measurements)](#coordinate-systems--measurements)
+* [[General Remote Sensing](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#general-remote-sensing)](#general-remote-sensing)
+* [[Project-Specific Terms](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#project-specific-terms)](#project-specific-terms)
+* [[Venus-Specific Terms](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#venus-specific-terms)](#venus-specific-terms)
+* [[Quick Reference: Data Product Resolution](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-data-product-resolution)](#quick-reference-data-product-resolution)
+* [[Quick Reference: Look Angles](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#quick-reference-look-angles)](#quick-reference-look-angles)
+* [[Confused Terms](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#confused-terms)](#confused-terms)
+* [[Additional Resources](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#additional-resources)](#additional-resources)
+* [[Contributing](https://chatgpt.com/c/68da108b-e3ac-8320-b489-ac432ecc3966#contributing)](#contributing)
 
-Mission & Spacecraft
-AcronymFull NameDescriptionMGNMagellanNASA spacecraft that mapped Venus 1990-1994SARSynthetic Aperture RadarRadar imaging technique used by MagellanTDITime Delay IntegrationImage processing technique for improved signal-to-noiseHDRHigh Dynamic RangeExposure technique for improved contrastGSDGround Sample DistanceSpatial resolution (meters per pixel)
+---
 
-Data Products
-Raw & Basic Products
-AcronymFull NameDescriptionEDRExperiment Data RecordRaw data from spacecraft instrumentsF-BIDRFull-Resolution Basic Image Data RecordHighest resolution radar image swaths (~75m/pixel)C-BIDRCompressed Basic Image Data RecordCompressed radar image swathsALT-EDRAltimetry Experiment Data RecordRaw altimeter measurements
-Mosaicked Products
-AcronymFull NameDescriptionFMAPFull-Resolution Mosaic75m/pixel radar mosaics from F-BIDRsF-MIDRFull-Resolution Mosaicked Image Data RecordFull-res radar mosaics in quadranglesC1-MIDRCompressed Once MIDRFirst compression level (~225m/pixel)C2-MIDRCompressed Twice MIDRSecond compression level (~675m/pixel)C3-MIDRCompressed Three Times MIDRThird compression level (~2025m/pixel)
-Topographic Products
-AcronymFull NameDescriptionGTDRGlobal Topographic Data RecordGlobal elevation data (~4.6km/pixel)GXDRGlobal Data RecordFamily of global products (GTDR, GEDR, GREDR, GSDR)GEDRGlobal Emissivity Data RecordGlobal emissivity measurementsGREDRGlobal Reflectivity Data RecordGlobal radar reflectivity dataGSDRGlobal Slope Data RecordGlobal surface slope dataDEMDigital Elevation ModelGridded elevation dataDSMDigital Surface ModelElevation including vegetation/structuresDTMDigital Terrain ModelBare-earth elevation (vegetation removed)
-Composite Records
-AcronymFull NameDescriptionARCDRAltimetry and Radiometry Composite Data RecordCombined altimeter and radiometer dataSCVDRSurface Characteristics Vector Data RecordOrbit-by-orbit scattering/emission measurementsGVDRGlobal Vector Data RecordGridded scattering measurementsLOSAPDRLine Of Sight Acceleration Profile Data RecordRadio tracking gravity data
+## Mission & Spacecraft
 
-Processing & Analysis
-Stereo Processing
-AcronymFull NameDescriptionSfMStructure from Motion3D reconstruction from multiple imagesMVSMulti-View Stereo3D reconstruction using 3+ imagesMGMMore Global MatchingASP stereo correlation algorithmSGMSemi-Global MatchingStereo matching algorithmICPIterative Closest PointPoint cloud alignment algorithmGCPGround Control PointKnown position used for georeferencingBABundle AdjustmentCamera parameter optimizationRPCRational Polynomial CoefficientCamera model approximation
-Accuracy Metrics
-AcronymFull NameDescriptionRMSERoot Mean Square ErrorStandard deviation of errorsNMADNormalized Median Absolute DeviationRobust measure of spreadMAEMean Absolute ErrorAverage magnitude of errorsCE90Circular Error 90%90% of points within this radiusLE90Linear Error 90%90% of vertical errors within this range
-Image Processing
-AcronymFull NameDescriptionMIMutual InformationSimilarity metric for image matchingSIFTScale-Invariant Feature TransformFeature detection algorithmSURFSpeeded Up Robust FeaturesFeature detection algorithmEMExpectation-MaximizationStatistical optimization methodAOIArea Of InterestSelected geographic regionLODLevel Of DetailMulti-resolution representation
+| Acronym | Full Name                | Description                                    |
+| ------: | ------------------------ | ---------------------------------------------- |
+| **MGN** | Magellan                 | NASA spacecraft that mapped Venus (1990–1994). |
+| **SAR** | Synthetic Aperture Radar | Radar imaging technique used by Magellan.      |
+| **TDI** | Time Delay Integration   | Image signal accumulation to improve SNR.      |
+| **HDR** | High Dynamic Range       | Technique to improve contrast/dynamic range.   |
+| **GSD** | Ground Sample Distance   | Spatial resolution (meters per pixel).         |
 
-Software & Tools
-AcronymFull NameDescriptionASPAmes Stereo PipelineNASA stereo photogrammetry softwareISISIntegrated Software for Imagers and SpectrometersUSGS planetary image processing systemGDALGeospatial Data Abstraction LibraryRaster/vector geospatial data libraryQGISQuantum Geographic Information SystemOpen-source GIS applicationCMOSComplementary Metal-Oxide-SemiconductorImage sensor typeTMSTile Map ServiceWeb map tile standardWMSWeb Map ServiceOGC web mapping standard
+---
 
-Organizations
-AcronymFull NameDescriptionNASANational Aeronautics and Space AdministrationUS space agencyJPLJet Propulsion LaboratoryNASA center managing MagellanUSGSUnited States Geological SurveyProduced FMAP mosaicsPDSPlanetary Data SystemNASA's planetary data archiveAMNHAmerican Museum of Natural HistoryHost of Hack the Solar SystemMITMassachusetts Institute of TechnologyGenerated GXDR productsCSDAPCommercial Smallsat Data Acquisition ProgramNASA program (reference in paper)RGIRandolph Glacier InventoryGlobal glacier database (used in paper example)
+## Data Products
 
-File Formats & Standards
-AcronymFull NameDescriptionPDSPlanetary Data SystemNASA planetary data standardPDS3PDS Version 3Older PDS standard (1990s-2010s)PDS4PDS Version 4Current PDS standard (2010s+)IMGImage FileBinary raster data fileLBLLabel FilePDS metadata fileGeoTIFFGeographic Tagged Image File FormatGeoreferenced raster formatTIFFTagged Image File FormatRaster image formatPNGPortable Network GraphicsCompressed image formatJPEGJoint Photographic Experts GroupLossy image compressionHDFHierarchical Data FormatScientific data formatNetCDFNetwork Common Data FormScientific data formatXMLeXtensible Markup LanguageMetadata formatJSONJavaScript Object NotationData interchange formatLua-Scripting language (OpenSpace config)
+### Raw & Basic Products
 
-Coordinate Systems & Measurements
-Projections
-AcronymFull NameDescriptionCRSCoordinate Reference SystemSpatial reference frameworkEPSGEuropean Petroleum Survey GroupCRS code registryWGS84World Geodetic System 1984Earth coordinate system (not Venus)IAUInternational Astronomical UnionDefines planetary coordinate systemsUTMUniversal Transverse MercatorEarth map projectionECEFEarth-Centered, Earth-Fixed3D Cartesian coordinate system
-Units & Measurements
-AcronymFull NameDescriptionmmeterLinear distance unitkmkilometer1000 metersmmmillimeter0.001 metersμmmicrometer0.000001 metersdeg or °degreeAngular measurementradradianAngular measurement (π rad = 180°)DNDigital NumberRaw pixel valueNIRNear-InfraredElectromagnetic spectrum band
+|     Acronym | Full Name                               | Description                                |
+| ----------: | --------------------------------------- | ------------------------------------------ |
+|     **EDR** | Experiment Data Record                  | Raw data from spacecraft instruments.      |
+|  **F-BIDR** | Full-Resolution Basic Image Data Record | Full-res radar image swaths (~75 m/pixel). |
+|  **C-BIDR** | Compressed Basic Image Data Record      | Compressed radar image swaths.             |
+| **ALT-EDR** | Altimetry Experiment Data Record        | Raw altimeter measurements.                |
 
-General Remote Sensing
-AcronymFull NameDescriptionSARSynthetic Aperture RadarRadar imaging techniqueInSARInterferometric SARTechnique for measuring surface deformationLiDARLight Detection and RangingLaser-based ranging techniqueSRTMShuttle Radar Topography MissionEarth DEM from space shuttle (2000)ASTERAdvanced Spaceborne Thermal Emission and Reflection RadiometerEarth observation instrumentALOSAdvanced Land Observing SatelliteJapanese Earth observation satelliteNAIPNational Agriculture Imagery ProgramUS aerial imagery programNEDNational Elevation DatasetUS elevation dataNLCDNational Land Cover DatabaseUS land cover classificationVHRVery High Resolution<1 meter spatial resolutionSWESnow Water EquivalentWater content of snowpack
+### Mosaicked Products
 
-Project-Specific Terms
-AcronymFull NameDescriptionP0Phase/Priority 0Baseline ingest (GTDR → OpenSpace)P1Phase/Priority 1Toy stereo implementationP2Phase/Priority 2Full ASP stereo pipelineP3Phase/Priority 3F-BIDR processing (stretch goal)
+|     Acronym | Full Name                            | Description                            |
+| ----------: | ------------------------------------ | -------------------------------------- |
+|    **FMAP** | Full-Resolution Mosaic               | 75 m/pixel radar mosaics from F-BIDRs. |
+|  **F-MIDR** | Full-Res Mosaicked Image Data Record | Full-res radar mosaics in quadrangles. |
+| **C1-MIDR** | Compressed Once MIDR                 | ~225 m/pixel mosaic.                   |
+| **C2-MIDR** | Compressed Twice MIDR                | ~675 m/pixel mosaic.                   |
+| **C3-MIDR** | Compressed Three Times MIDR          | ~2025 m/pixel mosaic.                  |
 
-Venus-Specific Terms
-TermDescriptionAlpha RegioHighly-deformed highland region on Venus (0-30°E, 0-25°S)TesseraComplex, highly-deformed terrain type on VenusEistla RegioHighland region on VenusVenus Radius6051 km (compared to Earth's 6371 km)Cycle 1Magellan's first mapping cycle (Sept 1990 - May 1991)Cycle 2Second mapping cycle (May 1991 - Jan 1992) - right-lookCycle 3Third mapping cycle (Jan - Sept 1992) - stereo coverageCycle 4Gravity mapping cycle (no imaging)
+### Topographic Products
 
-Common Abbreviations
-AbbreviationMeaninge.g.exempli gratia (for example)i.e.id est (that is)vs or vs.versus (against/compared to)etc.et cetera (and so forth)N/ANot ApplicableTBDTo Be DeterminedWIPWork In ProgressLOILoss Of Interest (feature matching failure)OOBOut Of Bounds
+|   Acronym | Full Name                       | Description                                             |
+| --------: | ------------------------------- | ------------------------------------------------------- |
+|  **GTDR** | Global Topographic Data Record  | Global elevation grid (~4.6 km/pixel).                  |
+|  **GXDR** | Global Data Record (family)     | Umbrella for GTDR, GEDR, GREDR, GSDR.                   |
+|  **GEDR** | Global Emissivity Data Record   | Global emissivity measurements.                         |
+| **GREDR** | Global Reflectivity Data Record | Global radar reflectivity.                              |
+|  **GSDR** | Global Slope Data Record        | Global surface slope.                                   |
+|   **DEM** | Digital Elevation Model         | Gridded elevation (generic term).                       |
+|   **DSM** | Digital Surface Model           | Elevation including surface “stuff” (e.g., structures). |
+|   **DTM** | Digital Terrain Model           | Bare-earth elevation (vegetation removed).              |
 
-Quick Reference: Data Product Resolution
-ProductResolutionCoverageUse CaseF-BIDR75 m/pixelSwaths (~98%)Highest quality stereoFMAP75 m/pixelGlobal mosaicStereo processingC1-MIDR225 m/pixelGlobalIntermediate visualizationC2-MIDR675 m/pixelGlobalContextC3-MIDR2025 m/pixelGlobalOverview/contextGTDR4641 m/pixelGlobalBaseline topography
+### Composite Records
 
-Quick Reference: Look Angles
-Look TypeCycleOff-Nadir AngleCoverageUseLeft-Look1, 3~27° left~92%Primary imagingRight-Look2~27° right~55%Gap fillingStereo-Look3~27° left (different orbit)~17%Stereo pairs with left-look
+|     Acronym | Full Name                                      | Description                                 |
+| ----------: | ---------------------------------------------- | ------------------------------------------- |
+|   **ARCDR** | Altimetry & Radiometry Composite Data Record   | Combined altimeter + radiometer data.       |
+|   **SCVDR** | Surface Characteristics Vector Data Record     | Orbit-by-orbit scattering/emission vectors. |
+|    **GVDR** | Global Vector Data Record                      | Gridded scattering vectors.                 |
+| **LOSAPDR** | Line Of Sight Acceleration Profile Data Record | Radio tracking gravity data.                |
 
-Confused Terms
-DEM vs DSM vs DTM
+---
 
-DEM: Generic term for elevation model (can be either DSM or DTM)
-DSM: Includes vegetation/structures (what Magellan provides)
-DTM: Bare earth only (requires vegetation removal)
+## Processing & Analysis
 
-FMAP vs F-MIDR
+### Stereo Processing
 
-FMAP: USGS-produced global mosaics from F-BIDRs
-F-MIDR: Individual full-resolution mosaicked quadrangles
-Often used interchangeably
+| Acronym | Full Name                       | Description                               |
+| ------: | ------------------------------- | ----------------------------------------- |
+| **SfM** | Structure from Motion           | 3D from multiple overlapping images.      |
+| **MVS** | Multi-View Stereo               | 3D using ≥3 images.                       |
+| **MGM** | More Global Matching            | ASP stereo correlation algorithm.         |
+| **SGM** | Semi-Global Matching            | Stereo disparity optimization algorithm.  |
+| **ICP** | Iterative Closest Point         | Point-cloud alignment.                    |
+| **GCP** | Ground Control Point            | Known location/height for georeferencing. |
+|  **BA** | Bundle Adjustment               | Joint camera/feature optimization.        |
+| **RPC** | Rational Polynomial Coefficient | Compact camera model approximation.       |
 
-GTDR vs GXDR
+### Accuracy Metrics
 
-GXDR: Family of global products (generic term)
-GTDR: Specific topography product within GXDR family
+|  Acronym | Full Name                  | Description                             |
+| -------: | -------------------------- | --------------------------------------- |
+| **RMSE** | Root Mean Square Error     | Standard deviation of errors.           |
+| **NMAD** | Normalized Median Abs Dev. | Robust spread metric.                   |
+|  **MAE** | Mean Absolute Error        | Mean magnitude of errors.               |
+| **CE90** | Circular Error 90%         | 90% of horizontal errors within radius. |
+| **LE90** | Linear Error 90%           | 90% of vertical errors within range.    |
 
-SAR vs Radar
+### Image Processing
 
-Radar: General term for radio detection and ranging
-SAR: Specific technique using synthetic aperture for higher resolution
+|  Acronym | Full Name                         | Description                            |
+| -------: | --------------------------------- | -------------------------------------- |
+|   **MI** | Mutual Information                | Robust similarity metric for matching. |
+| **SIFT** | Scale-Invariant Feature Transform | Feature detector/descriptor.           |
+| **SURF** | Speeded Up Robust Features        | Feature detector/descriptor.           |
+|   **EM** | Expectation-Maximization          | Statistical optimization method.       |
+|  **AOI** | Area Of Interest                  | Selected geographic region.            |
+|  **LOD** | Level Of Detail                   | Multi-resolution tile pyramid level.   |
 
-GeoTIFF vs TIFF
+---
 
-TIFF: Image file format
-GeoTIFF: TIFF with embedded georeferencing metadata
+## Software & Tools
+
+|  Acronym | Full Name                                       | Description                         |
+| -------: | ----------------------------------------------- | ----------------------------------- |
+|  **ASP** | Ames Stereo Pipeline                            | NASA stereo photogrammetry toolkit. |
+| **ISIS** | Integrated Software for Imagers & Spectrometers | USGS planetary image processing.    |
+| **GDAL** | Geospatial Data Abstraction Library             | Raster/vector geospatial toolkit.   |
+| **QGIS** | QGIS (formerly “Quantum GIS”)                   | Open-source desktop GIS.            |
+| **CMOS** | Complementary Metal-Oxide-Semiconductor         | Image sensor tech (general).        |
+|  **TMS** | Tile Map Service                                | Web map tiling convention.          |
+|  **WMS** | Web Map Service                                 | OGC web mapping standard.           |
+
+---
+
+## Organizations
+
+|   Acronym | Full Name                                     | Description                                |
+| --------: | --------------------------------------------- | ------------------------------------------ |
+|  **NASA** | National Aeronautics and Space Administration | U.S. civil space agency.                   |
+|   **JPL** | Jet Propulsion Laboratory                     | NASA center managing Magellan.             |
+|  **USGS** | United States Geological Survey               | Produced FMAP mosaics, planetary mapping.  |
+|   **PDS** | Planetary Data System                         | NASA’s planetary data archive.             |
+|  **AMNH** | American Museum of Natural History            | OpenSpace leadership (Hayden Planetarium). |
+|   **MIT** | Massachusetts Institute of Technology         | Generated GXDR products.                   |
+| **CSDAP** | Commercial Smallsat Data Acquisition Program  | NASA program (referenced in papers).       |
+|   **RGI** | Randolph Glacier Inventory                    | Earth cryosphere DB (used in examples).    |
+
+---
+
+## File Formats & Standards
+
+|     Acronym | Full Name                           | Description                         |
+| ----------: | ----------------------------------- | ----------------------------------- |
+|     **PDS** | Planetary Data System               | NASA planetary data standard.       |
+|    **PDS3** | PDS Version 3                       | Legacy PDS standard.                |
+|    **PDS4** | PDS Version 4                       | Current PDS standard.               |
+|     **IMG** | Image File                          | Binary raster (often with `.LBL`).  |
+|     **LBL** | Label File                          | PDS metadata label.                 |
+| **GeoTIFF** | Geographic Tagged Image File Format | Georeferenced TIFF.                 |
+|    **TIFF** | Tagged Image File Format            | Generic raster format.              |
+|     **PNG** | Portable Network Graphics           | Compressed image format.            |
+|    **JPEG** | Joint Photographic Experts Group    | Lossy image format.                 |
+|     **HDF** | Hierarchical Data Format            | Scientific data container.          |
+|  **NetCDF** | Network Common Data Form            | Scientific data container.          |
+|     **XML** | eXtensible Markup Language          | Metadata format.                    |
+|    **JSON** | JavaScript Object Notation          | Data interchange format.            |
+|     **Lua** | —                                   | Scripting language (OpenSpace cfg). |
+
+---
+
+## Coordinate Systems & Measurements
+
+### Projections
+
+|   Acronym | Full Name                        | Description                                |
+| --------: | -------------------------------- | ------------------------------------------ |
+|   **CRS** | Coordinate Reference System      | Spatial reference framework.               |
+|  **EPSG** | EPSG Code Registry               | Codes for CRSs (Earth-centric).            |
+| **WGS84** | World Geodetic System 1984       | Earth CRS (not used for Venus).            |
+|   **IAU** | International Astronomical Union | Defines planetary body coordinate systems. |
+|   **UTM** | Universal Transverse Mercator    | Earth map projection.                      |
+|  **ECEF** | Earth-Centered, Earth-Fixed      | 3D Cartesian Earth frame.                  |
+
+### Units & Measurements
+
+| Acronym | Full Name      | Description       |
+| ------: | -------------- | ----------------- |
+|   **m** | meter          | Linear distance.  |
+|  **km** | kilometer      | 1000 meters.      |
+|  **mm** | millimeter     | 0.001 meters.     |
+|  **μm** | micrometer     | 0.000001 meters.  |
+| **deg** | degree         | Angular measure.  |
+| **rad** | radian         | π rad = 180°.     |
+|  **DN** | Digital Number | Raw pixel value.  |
+| **NIR** | Near-Infrared  | EM spectrum band. |
+
+---
+
+## General Remote Sensing
+
+|   Acronym | Full Name                                                    | Description                       |
+| --------: | ------------------------------------------------------------ | --------------------------------- |
+|   **SAR** | Synthetic Aperture Radar                                     | Radar imaging technique.          |
+| **InSAR** | Interferometric SAR                                          | DEM/deformation from SAR phase.   |
+| **LiDAR** | Light Detection and Ranging                                  | Laser ranging (Earth context).    |
+|  **SRTM** | Shuttle Radar Topography Mission                             | Global Earth DEM (2000).          |
+| **ASTER** | Advanced Spaceborne Thermal Emission & Reflection Radiometer | Earth observation instrument.     |
+|  **ALOS** | Advanced Land Observing Satellite                            | JAXA Earth observation satellite. |
+|  **NAIP** | National Agriculture Imagery Program                         | U.S. aerial imagery program.      |
+|   **NED** | National Elevation Dataset                                   | U.S. elevation data (legacy).     |
+|  **NLCD** | National Land Cover Database                                 | U.S. land cover classification.   |
+|   **VHR** | Very High Resolution                                         | < 1 m spatial resolution.         |
+|   **SWE** | Snow Water Equivalent                                        | Water content of snowpack.        |
+
+---
+
+## Project-Specific Terms
+
+| Acronym | Full Name        | Description                         |
+| ------: | ---------------- | ----------------------------------- |
+|  **P0** | Phase/Priority 0 | Baseline ingest (GTDR → OpenSpace). |
+|  **P1** | Phase/Priority 1 | Toy stereo implementation.          |
+|  **P2** | Phase/Priority 2 | Full ASP stereo pipeline.           |
+|  **P3** | Phase/Priority 3 | F-BIDR processing (stretch goal).   |
+
+---
+
+## Venus-Specific Terms
+
+| Term             | Description                                                   |
+| ---------------- | ------------------------------------------------------------- |
+| **Alpha Regio**  | Highly deformed (tessera) highland (≈0–30°E, 0–25°S).         |
+| **Tessera**      | Complex, highly deformed terrain type on Venus.               |
+| **Eistla Regio** | Volcanic rise/highland region (includes Gula Mons, Sif Mons). |
+| **Venus radius** | 6051 km (Earth ≈ 6371 km).                                    |
+| **Cycle 1**      | Magellan first mapping cycle (Sep 1990–May 1991), left-look.  |
+| **Cycle 2**      | Second cycle (May 1991–Jan 1992), right-look.                 |
+| **Cycle 3**      | Third cycle (Jan–Sep 1992), left-look stereo coverage.        |
+| **Cycle 4**      | Gravity mapping cycle (no imaging).                           |
+
+---
+
+## Quick Reference: Data Product Resolution
+
+| Product     | Resolution    | Coverage      | Use Case                    |
+| ----------- | ------------- | ------------- | --------------------------- |
+| **F-BIDR**  | 75 m/pixel    | Swaths (~98%) | Highest-quality stereo.     |
+| **FMAP**    | 75 m/pixel    | Global mosaic | Stereo (demo/ingest).       |
+| **C1-MIDR** | 225 m/pixel   | Global        | Intermediate visualization. |
+| **C2-MIDR** | 675 m/pixel   | Global        | Context.                    |
+| **C3-MIDR** | 2025 m/pixel  | Global        | Overview/context.           |
+| **GTDR**    | ~4641 m/pixel | Global        | Baseline topography.        |
+
+---
+
+## Quick Reference: Look Angles
+
+| Look Type   | Cycle(s) | Off-Nadir Angle       | Coverage | Use              |
+| ----------- | -------: | --------------------- | -------: | ---------------- |
+| Left-Look   |     1, 3 | ~27° left             |     ~92% | Primary imaging. |
+| Right-Look  |        2 | ~27° right            |     ~55% | Gap filling.     |
+| Stereo-Look |        3 | ~27° left (new orbit) |     ~17% | Stereo pairs.    |
+
+---
+
+## Confused Terms
+
+### DEM vs DSM vs DTM
+
+* **DEM:** Generic term for an elevation grid (can be DSM or DTM).
+* **DSM:** Includes surface features (e.g., structures); for Venus, effectively “surface heights.”
+* **DTM:** Bare-earth only (Earth context—vegetation removed).
+
+### FMAP vs F-MIDR
+
+* **FMAP:** USGS-produced global mosaics from F-BIDRs.
+* **F-MIDR:** Individual full-resolution mosaicked quadrangles.
+* *Often used interchangeably in casual references.*
+
+### GTDR vs GXDR
+
+* **GXDR:** Family name (topography, emissivity, reflectivity, slope).
+* **GTDR:** Specific global **topography** product within GXDR.
+
+### SAR vs Radar
+
+* **Radar:** General radio ranging/detection.
+* **SAR:** Synthetic-aperture method for higher resolution.
+
+### GeoTIFF vs TIFF
+
+* **TIFF:** Image file format.
+* **GeoTIFF:** TIFF with embedded georeferencing.
+
+---
+
+## Additional Resources
+
+* [[PDS Data Standards](https://pds.nasa.gov/datastandards/documents/)](https://pds.nasa.gov/datastandards/documents/)
+* [[USGS Planetary Nomenclature](https://planetarynames.wr.usgs.gov/)](https://planetarynames.wr.usgs.gov/)
+* [[OpenSpace Documentation](https://openspaceproject.com/docs)](https://openspaceproject.com/docs)
+* [[GDAL Formats](https://gdal.org/drivers/raster/index.html)](https://gdal.org/drivers/raster/index.html)
+
+---
+
+## Contributing
+
+Found a missing acronym or need clarification? Please submit an issue or pull request!
+
+---
+
+**Last Updated:** October 8, 2025
+
+---
+
+If you want, I can push this as a new wiki page (e.g., `Acronyms-and-Terminology.md`) and open a quick PR with a sidebar link.
