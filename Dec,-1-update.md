@@ -29,11 +29,23 @@
 
 **Recommended Solution:** Dr. Robert Herrick (NASA, Magellan team) recommends mutual information matching instead of cross-correlation.
 
+### Why are we doing this?
+
+Venus is completely covered by thick clouds, so normal cameras cannot photograph its surface. NASA's Magellan spacecraft used radar (SAR) to "see" through the clouds and map the planet. The spacecraft looked at the same areas from two different angles: once looking left, once looking right. Just like how your two eyes see slightly different views and your brain combines them to perceive depth, we can combine these two radar views to calculate the height of mountains and valleys on Venus.
+
+The problem is that radar images from opposite directions look very different from each other. Imagine shining a flashlight on a basketball from the left side, then from the right side. The bright and dark areas swap places. This confuses the software that tries to match the two images together. Our challenge is to find a way to match these "inverted" images so we can calculate surface elevations.
+
 ---
 
 ## Phase 0: Data Acquisition
 
 **Status:** Complete
+
+### Why are we doing this?
+
+Before we can do any calculations, we need the actual radar images to work with. We downloaded two images of the same area on Venus: one taken while the spacecraft was looking left, and one taken while looking right. We also downloaded a low-resolution elevation map that scientists have already created. This existing map will serve as our answer key to check if our results are correct.
+
+We originally tried to get images of a region called Alpha Regio, but discovered that area was only photographed from one direction. You cannot perceive depth with only one eye, and similarly, we cannot calculate elevation with only one image. We switched to Lavinia Planitia because that region has complete coverage from both directions.
 
 ### Region Selection
 
@@ -70,6 +82,10 @@
 
 **Status:** Complete
 
+### Why are we doing this?
+
+NASA has already built specialized software for exactly this kind of problem: the Ames Stereo Pipeline (ASP). It was designed to create elevation maps from stereo images taken by Mars rovers and orbiters. We are installing this software and setting up our computer to run it. Rather than writing everything from scratch, we start with NASA's proven tools and then adapt them for Venus radar data, which behaves differently than the optical cameras ASP was designed for.
+
 | Component | Details |
 |:----------|:--------|
 | OS | CachyOS Linux (native) |
@@ -91,9 +107,23 @@ conda activate asp
 
 **Status:** In Progress
 
+### Why are we doing this?
+
+This is the heart of the project. Stereo matching means finding which pixel in the left image corresponds to which pixel in the right image. Once you know that a mountain peak appears at pixel 1000 in the left image and pixel 1050 in the right image, that 50-pixel shift tells you something about the mountain's height.
+
+Standard stereo software assumes that the same feature looks similar in both images. But in opposite-look radar, the same mountain can appear bright in one image and dark in the other. This breaks all the normal matching methods. We need to systematically test different approaches to find one that works despite this brightness inversion problem.
+
+We are running a series of experiments, starting with methods we expect to fail (to document the problem) and progressing toward more sophisticated techniques that might succeed.
+
+---
+
 ### VENUS-001: Baseline Interest Point Matching
 
 **Status:** Failed
+
+### Why are we doing this?
+
+This experiment establishes our baseline. Interest point matching is the standard first step in stereo processing. The software looks for distinctive features like corners and edges, then tries to find the same features in both images. We expected this to fail because the brightness inversion makes features look completely different between the two images. Running this experiment documents the failure scientifically and proves that we cannot simply use off-the-shelf methods.
 
 **Objective:** Establish baseline failure using standard ASP interest point matching.
 
@@ -121,6 +151,10 @@ Number of IPs left after filtering is 6 which is less than the required amount o
 ---
 
 ### VENUS-002: Intensity-Based Correlation
+
+### Why are we doing this?
+
+After interest point matching failed, we tested the next simplest approach: sliding a small window across the image and measuring how similar the pixel brightness values are. We tested three variations of this idea. All of them assume that matching areas should have similar brightness, which is exactly what fails with opposite-look radar. We ran these experiments to systematically rule out all intensity-based methods and build the scientific case for why we need more sophisticated approaches.
 
 #### VENUS-002-A: Cost Mode 0 (Absolute Difference)
 
@@ -217,6 +251,12 @@ All intensity-based correlation methods fail due to radiometric decorrelation. T
 
 **Status:** Running
 
+### Why are we doing this?
+
+The Census transform takes a completely different approach. Instead of comparing raw brightness values, it looks at the pattern of which neighboring pixels are brighter or darker than the center pixel. Imagine describing a face not by skin color, but by saying "the nose is higher than the mouth, the eyes are above the nose." This relative description might survive even if the lighting changes dramatically.
+
+In our radar images, even though absolute brightness is inverted, the local structure of the terrain might still create similar relative patterns. A crater rim might still have "brighter inside, darker outside" in a relative sense. This experiment tests whether the Census transform can find matches where raw brightness comparison failed.
+
 **Objective:** Test Semi-Global Matching with Census transform.
 
 **Hypothesis:** Census transform encodes local structure as bit strings comparing whether each neighbor is brighter or darker than the center pixel. This relative ordering may be preserved even when absolute intensities are inverted.
@@ -245,6 +285,12 @@ parallel_stereo lavinia_left.tif lavinia_right.tif output/sgm_census \
 
 **Status:** Queued
 
+### Why are we doing this?
+
+Edges and boundaries between different terrain features tend to appear in the same locations regardless of which direction the radar is looking from. A cliff edge is still a cliff edge whether lit from the left or right. By converting our images into "edge maps" before matching, we remove the problematic brightness information and keep only the structural information that should be consistent between both views.
+
+This is like tracing the outlines of objects in two photographs taken with different lighting. The outlines should match even if the shading is completely different.
+
 **Objective:** Convert SAR images to gradient magnitude before matching.
 
 **Rationale:** Edge locations are preserved regardless of illumination direction.
@@ -259,6 +305,12 @@ parallel_stereo lavinia_left.tif lavinia_right.tif output/sgm_census \
 ### VENUS-005: Mutual Information Matching
 
 **Status:** Queued
+
+### Why are we doing this?
+
+Mutual information is a statistical measure from information theory. It asks: "If I know the brightness of a pixel in the left image, how much does that tell me about the brightness of the corresponding pixel in the right image?" Crucially, it does not assume that bright matches bright. It can detect that bright in the left image consistently corresponds to dark in the right image, and count that as a strong match.
+
+This is the approach recommended by Dr. Robert Herrick, who worked on the original Magellan mission. It is specifically designed for situations where two images are related but not in a simple way. This is our most theoretically promising approach for the opposite-look radar problem.
 
 **Objective:** Implement statistical matching based on information theory.
 
@@ -277,6 +329,12 @@ parallel_stereo lavinia_left.tif lavinia_right.tif output/sgm_census \
 
 **Status:** Queued
 
+### Why are we doing this?
+
+Once we successfully match the two images, we will have a "disparity map" showing how far each point shifted between the left and right views. But shift measured in pixels is not the same as height measured in meters. We need to convert pixel shifts into actual elevation values.
+
+Normally this conversion uses precise information about camera positions and angles. We do not have that information for these mosaic images. Instead, we will use a shortcut: compare our disparity map to the existing low-resolution elevation map (GTDR) and find a scaling factor that makes them match. This gives us a practical way to produce elevation values even without perfect geometric information.
+
 **Objective:** Convert successful disparity map to elevation.
 
 **Challenge:** No camera models available for map-projected mosaics.
@@ -288,6 +346,10 @@ parallel_stereo lavinia_left.tif lavinia_right.tif output/sgm_census \
 ### VENUS-007: Decision Gate
 
 **Status:** Queued
+
+### Why are we doing this?
+
+After running all our experiments, we need to objectively evaluate which method worked best. This is not just about picking a winner, but about documenting the decision criteria so others can understand and reproduce our work. We will compare each method's results against our validation data and select the approach that produces the most complete, accurate, and scientifically useful elevation map.
 
 **Objective:** Select best method for final DEM generation.
 
@@ -308,6 +370,16 @@ parallel_stereo lavinia_left.tif lavinia_right.tif output/sgm_census \
 | Phase 4 | Validation against GTDR | Blocked |
 | Phase 5 | OpenSpace Integration | Blocked |
 | Phase 6 | Documentation | Ongoing |
+
+### Why are we doing this?
+
+**Phase 3 (DEM Generation):** Once we identify a working matching method, we will run it on the full dataset to produce a complete elevation map of our target region.
+
+**Phase 4 (Validation):** Science requires verification. We will compare our generated elevation map against the existing GTDR data to measure accuracy and identify any systematic errors.
+
+**Phase 5 (OpenSpace Integration):** The final elevation map will be imported into OpenSpace, an open-source visualization software, so that anyone can explore the Venus terrain we have mapped in an interactive 3D environment.
+
+**Phase 6 (Documentation):** All of our methods, code, and results will be documented so that other researchers can reproduce our work, apply it to other regions of Venus, or adapt it for other planetary bodies.
 
 ---
 
